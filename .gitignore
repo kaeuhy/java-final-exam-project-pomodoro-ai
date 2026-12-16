@@ -1,0 +1,11 @@
+# API 키
+.env
+
+# IntelliJ: workspace.xml에 실행 설정(GEMINI_API_KEY 포함)이 저장됨
+.idea/
+
+# 빌드 결과물
+out/
+
+# macOS
+.DS_Store
